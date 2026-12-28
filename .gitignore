@@ -1,0 +1,12 @@
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+keystore.properties
+local.properties
+build/
+.gradle/
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+*backup*.json

@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Money Manager Pro logo" width="160"></p>
+
 # Money Manager Pro
 
 A free, offline-first personal money manager for Android. The app UI is a self-contained HTML/CSS/JavaScript asset wrapped in a small native Android WebView shell.
@@ -17,10 +19,11 @@ A free, offline-first personal money manager for Android. The app UI is a self-c
 
 - `app/assets/index.html` — complete app interface and logic
 - `app/src/com/moneymanagerpro/app/` — Android WebView shell and file-sharing provider
-- `app/AndroidManifest.xml` and `app/res/` — Android manifest and resources
 
-## Build note
+## Download
 
-This repository contains the app source. Build it with the Android SDK build tools (compile the Java sources against `android.jar`, package resources/assets with AAPT2, dex, zipalign, and sign with your own release keystore). Never commit a signing keystore, passwords, backups, or personal financial data.
+See the latest GitHub Release for the public APK.
 
-The public source starts with no preloaded loans, records, names, or personal data.
+## Privacy
+
+This public repository contains no personal financial records, backups, credentials, or signing keys. Release builds use a public test signing key; do not use that key for production distribution.
